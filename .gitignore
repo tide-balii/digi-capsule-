@@ -1,0 +1,70 @@
+# ──────────────────────────────────
+# Java / Maven
+# ──────────────────────────────────
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper (not committed to this repo — use system mvn)
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# ──────────────────────────────────
+# Node / Next.js / Frontend
+# ──────────────────────────────────
+node_modules/
+.next/
+dist/
+build/
+out/
+coverage/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ──────────────────────────────────
+# Environment files (never commit secrets)
+# ──────────────────────────────────
+# Real env files — exclude these
+.env
+.env.local
+.env.*.local
+infra/.env
+backend/api/.env
+# Example templates are safe to commit — do not exclude them
+!*.env.example
+!.env.example
+!.env.local.example
+
+# ──────────────────────────────────
+# OS / Editor artefacts
+# ──────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ──────────────────────────────────
+# Logs and temporary test output
+# ──────────────────────────────────
+backend/.venv/
+backend/api/*.log
+backend/api/*_qa.log
+backend/api/build_*.log
+backend/api/*verification*.log
+frontend/lint-out.txt
+test_output.txt
+cors-test.txt
+cookie_header.txt
+*.tmp
+
+# ──────────────────────────────────
+# Local scratch files
+# ──────────────────────────────────
+hello.txt
